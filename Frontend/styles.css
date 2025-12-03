@@ -1,0 +1,201 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e3f2fd;
+    color: #1e88e5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 100px auto;
+    padding: 50px 40px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #1e88e5;
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.input-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+input[type="text"] {
+    width: 75%;
+    padding: 18px 20px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    font-size: 20px;
+}
+
+#search-btn {
+    padding: 18px 25px;
+    background-color: #1e88e5;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    white-space: nowrap;
+    font-size: 20px;
+}
+
+#result-container {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #e3f2fd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    display: none;
+}
+
+.plant-section {
+    margin-bottom: 30px;
+}
+
+.title-box {
+    background-color: #1e88e5;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1.2em;
+}
+
+.plant-section h2,
+.plant-section h3,
+.plant-section h4 {
+    margin: 0;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+#plant-image,
+#selected-image {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+    margin: 20px auto;
+    background-color: #f5f5f5;
+}
+
+#image-caption {
+    color: #34495e;
+    font-size: 1em;
+    margin-top: 10px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+#plant-description,
+#plant-note {
+    color: #34495e;
+    font-size: 1.1em;
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #f0f8ff;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 10px;
+}
+
+#model-choice {
+    padding: 10px 20px;
+    font-size: 16px;
+    color: #333;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #fff;
+    width: 170px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#model-choice:hover {
+    border-color: #007bff;
+}
+
+#model-choice:focus {
+    border-color: #007bff;
+    background-color: #f9f9f9;
+}
+
+#model-choice option {
+    font-size: 16px;
+    padding: 10px;
+    background-color: #fff;
+    color: #333;
+}
+
+#model-choice option:hover {
+    background-color: #f1f1f1;
+}
+
+#predict-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #68cf6d;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#predict-btn:hover {
+    background-color: #2b8930;
+    transform: scale(1.05);
+}
+
+#choose-photo-btn {
+    padding: 15px 25px;
+    background-color: #1e88e5;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease-in-out;
+    text-transform: uppercase;
+}
+
+#choose-photo-btn:hover,
+#search-btn:hover {
+    background-color: #1565c0;
+    transform: scale(1.05);
+}
+
+#choose-photo-btn:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+#selected-image-container p,
+#plant-name-section p {
+    color: #34495e;
+    font-size: 20px;
+    font-weight: bold;
+}
+#scientific-name-result {
+    padding-top: 6px;
+}

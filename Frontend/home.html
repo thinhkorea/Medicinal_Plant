@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Nhận dạng cây thuốc Nam</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="container">
+            <h1>Nhận Dạng Cây Thuốc</h1>
+            <div class="input-section">
+                <input type="text" id="plant-name" placeholder="Nhập tên cây..." />
+                <button id="search-btn">Tìm kiếm</button>
+            </div>
+
+            <div class="action-buttons">
+                <!-- Nút chọn mô hình -->
+                <select id="model-choice">
+                    <option value="EfficientNetB3">EfficientNetB3</option>
+                    <option value="MobileNetV2">MobileNetV2</option>
+                </select>
+
+                <button type="button" id="choose-photo-btn">Chọn ảnh từ thiết bị</button>
+                <input type="file" id="file-input" accept="image/*" style="display: none" />
+                <button type="button" id="predict-btn">Nhận dạng</button>
+            </div>
+
+            <div id="selected-image-container" style="display: none">
+                <p>Hình ảnh đã chọn:</p>
+                <img id="selected-image" alt="Selected Image" />
+            </div>
+
+            <div id="result-container" style="display: none">
+                <div class="plant-section" id="plant-name-section">
+                    <div class="title-box">
+                        <h2 id="plant-name-result"></h2>
+                    </div>
+                    <p id="model-used"></p>
+                    <p id="scientific-name-result"></p>
+                    <p>Hình ảnh minh họa:</p>
+                    <img id="plant-image" alt="Plant Image" />
+                </div>
+
+                <div class="plant-section" id="description-section">
+                    <div class="title-box">
+                        <h4>Mô Tả</h4>
+                    </div>
+                    <p id="plant-description"></p>
+                </div>
+
+                <div class="plant-section" id="note-section">
+                    <div class="title-box">
+                        <h4>Lưu Ý</h4>
+                    </div>
+                    <p id="plant-note"></p>
+                </div>
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
